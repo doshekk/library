@@ -1,0 +1,622 @@
+﻿Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/E:/Java/java/IntelliJ%20IDEA%202026.1.1/plugins/maven/lib/maven3/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.library:library >-------------------------
+[INFO] Building library 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ library ---
+дек. 02, 2026 2:46:02 AM org.hibernate.Version logVersion
+INFO: HHH000412: Hibernate ORM core version 6.6.18.Final
+дек. 02, 2026 2:46:03 AM com.library.MainApp ensureDatabase
+INFO: Підключення до існуючої БД успішне.
+дек. 02, 2026 2:46:03 AM org.hibernate.cache.internal.RegionFactoryInitiator initiateService
+INFO: HHH000026: Second-level cache disabled
+дек. 02, 2026 2:46:03 AM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl configure
+WARN: HHH10001002: Using built-in connection pool (not intended for production use)
+дек. 02, 2026 2:46:04 AM org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator logConnectionInfo
+INFO: HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/library2]
+	Database driver: org.postgresql.Driver
+	Database version: 18.4
+	Autocommit mode: false
+	Isolation level: undefined/unknown
+	Minimum pool size: 1
+	Maximum pool size: 20
+дек. 02, 2026 2:46:05 AM org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator initiateService
+INFO: HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+дек. 02, 2026 2:46:05 AM org.hibernate.resource.transaction.backend.jdbc.internal.DdlTransactionIsolatorNonJtaImpl getIsolatedConnection
+INFO: HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@6166eca8] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+Hibernate: 
+    select
+        r1_0.email,
+        r1_0.category,
+        r1_0.reader_name 
+    from
+        public.readers r1_0 
+    where
+        r1_0.email=?
+Hibernate: 
+    select
+        r1_0.email,
+        r1_0.category,
+        r1_0.reader_name 
+    from
+        public.readers r1_0 
+    where
+        r1_0.email=?
+Hibernate: 
+    select
+        r1_0.email,
+        r1_0.category,
+        r1_0.reader_name 
+    from
+        public.readers r1_0 
+    where
+        r1_0.email=?
+Hibernate: 
+    select
+        p1_0.title,
+        p1_0.publication_year 
+    from
+        public.publications p1_0 
+    where
+        p1_0.title=?
+Hibernate: 
+    select
+        p1_0.title,
+        p1_0.publication_year 
+    from
+        public.publications p1_0 
+    where
+        p1_0.title=?
+Hibernate: 
+    select
+        p1_0.title,
+        p1_0.publication_year 
+    from
+        public.publications p1_0 
+    where
+        p1_0.title=?
+Hibernate: 
+    select
+        p1_0.title,
+        p1_0.publication_year 
+    from
+        public.publications p1_0 
+    where
+        p1_0.title=?
+Hibernate: 
+    select
+        c1_0.copy_id,
+        c1_0.title 
+    from
+        public.copies c1_0 
+    where
+        c1_0.copy_id=?
+Hibernate: 
+    select
+        c1_0.copy_id,
+        c1_0.title 
+    from
+        public.copies c1_0 
+    where
+        c1_0.copy_id=?
+Hibernate: 
+    select
+        c1_0.copy_id,
+        c1_0.title 
+    from
+        public.copies c1_0 
+    where
+        c1_0.copy_id=?
+Hibernate: 
+    select
+        c1_0.copy_id,
+        c1_0.title 
+    from
+        public.copies c1_0 
+    where
+        c1_0.copy_id=?
+Hibernate: 
+    select
+        l1_0.loan_id,
+        l1_0.issue_date,
+        l1_0.reader_email 
+    from
+        public.loans l1_0 
+    where
+        l1_0.loan_id=?
+Hibernate: 
+    select
+        l1_0.loan_id,
+        l1_0.issue_date,
+        l1_0.reader_email 
+    from
+        public.loans l1_0 
+    where
+        l1_0.loan_id=?
+Hibernate: 
+    select
+        l1_0.loan_id,
+        l1_0.issue_date,
+        l1_0.reader_email 
+    from
+        public.loans l1_0 
+    where
+        l1_0.loan_id=?
+Hibernate: 
+    select
+        l1_0.loan_id,
+        l1_0.issue_date,
+        l1_0.reader_email 
+    from
+        public.loans l1_0 
+    where
+        l1_0.loan_id=?
+Hibernate: 
+    select
+        l1_0.loan_id,
+        l1_0.issue_date,
+        l1_0.reader_email 
+    from
+        public.loans l1_0 
+    where
+        l1_0.loan_id=?
+Hibernate: 
+    select
+        l1_0.loan_id,
+        l1_0.issue_date,
+        l1_0.reader_email 
+    from
+        public.loans l1_0 
+    where
+        l1_0.loan_id=?
+Hibernate: 
+    select
+        l1_0.loan_id,
+        l1_0.issue_date,
+        l1_0.reader_email 
+    from
+        public.loans l1_0 
+    where
+        l1_0.loan_id=?
+Hibernate: 
+    select
+        l1_0.loan_id,
+        l1_0.issue_date,
+        l1_0.reader_email 
+    from
+        public.loans l1_0 
+    where
+        l1_0.loan_id=?
+Hibernate: 
+    select
+        l1_0.loan_id,
+        l1_0.issue_date,
+        l1_0.reader_email 
+    from
+        public.loans l1_0 
+    where
+        l1_0.loan_id=?
+Hibernate: 
+    select
+        l1_0.loan_id,
+        l1_0.issue_date,
+        l1_0.reader_email 
+    from
+        public.loans l1_0 
+    where
+        l1_0.loan_id=?
+Hibernate: 
+    select
+        l1_0.loan_id,
+        l1_0.issue_date,
+        l1_0.reader_email 
+    from
+        public.loans l1_0 
+    where
+        l1_0.loan_id=?
+Hibernate: 
+    select
+        l1_0.loan_id,
+        l1_0.issue_date,
+        l1_0.reader_email 
+    from
+        public.loans l1_0 
+    where
+        l1_0.loan_id=?
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        li1_0.copy_id,
+        li1_0.loan_id,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    where
+        (
+            li1_0.copy_id, li1_0.loan_id
+        ) in ((?, ?))
+Hibernate: 
+    select
+        l1_0.loan_id,
+        l1_0.issue_date,
+        r1_0.reader_name,
+        r1_0.category,
+        r1_0.email,
+        c1_0.copy_id,
+        p1_0.title,
+        p1_0.publication_year,
+        li1_0.due_date 
+    from
+        public.loan_items li1_0 
+    join
+        public.loans l1_0 
+            on l1_0.loan_id=li1_0.loan_id 
+    join
+        public.readers r1_0 
+            on r1_0.email=l1_0.reader_email 
+    join
+        public.copies c1_0 
+            on c1_0.copy_id=li1_0.copy_id 
+    join
+        public.publications p1_0 
+            on p1_0.title=c1_0.title 
+    order by
+        l1_0.loan_id,
+        c1_0.copy_id
+дек. 02, 2026 2:46:07 AM com.library.MainApp main
+INFO: Номер видачі | Дата видачі | Читач | Категорія | Email | Примірник | Назва видання | Рік | Повернути до
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 101 | 2026-09-02 | Олена Петренко | Студент | olena.petrenko@example.org | 3101 | Основи алгоритмізації | 2023 | 2026-09-16
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 101 | 2026-09-02 | Олена Петренко | Студент | olena.petrenko@example.org | 3102 | Бази даних: практикум | 2024 | 2026-09-16
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 101 | 2026-09-02 | Олена Петренко | Студент | olena.petrenko@example.org | 3104 | Архітектура комп’ютера | 2025 | 2026-09-24
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 102 | 2026-09-03 | Ігор Мельник | Викладач | ihor.melnyk@example.org | 3102 | Бази даних: практикум | 2024 | 2026-09-24
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 102 | 2026-09-03 | Ігор Мельник | Викладач | ihor.melnyk@example.org | 3103 | Історія Черкащини | 2021 | 2026-09-24
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 103 | 2026-09-05 | Олена Петренко | Студент | olena.petrenko@example.org | 3101 | Основи алгоритмізації | 2023 | 2026-09-19
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 103 | 2026-09-05 | Олена Петренко | Студент | olena.petrenko@example.org | 3104 | Архітектура комп’ютера | 2025 | 2026-09-19
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 104 | 2026-09-07 | Наталія Бондар | Містянин | nataliia.bondar@example.org | 3103 | Історія Черкащини | 2021 | 2026-09-21
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 104 | 2026-09-07 | Наталія Бондар | Містянин | nataliia.bondar@example.org | 3104 | Архітектура комп’ютера | 2025 | 2026-09-21
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 105 | 2026-09-09 | Ігор Мельник | Викладач | ihor.melnyk@example.org | 3101 | Основи алгоритмізації | 2023 | 2026-09-30
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 105 | 2026-09-09 | Ігор Мельник | Викладач | ihor.melnyk@example.org | 3103 | Історія Черкащини | 2021 | 2026-09-30
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 106 | 2026-09-19 | Олена Петренко | Студент | olena.petrenko@example.org | 3101 | Основи алгоритмізації | 2023 | 2026-10-03
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 106 | 2026-09-19 | Олена Петренко | Студент | olena.petrenko@example.org | 3102 | Бази даних: практикум | 2024 | 2026-10-03
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 106 | 2026-09-19 | Олена Петренко | Студент | olena.petrenko@example.org | 3104 | Архітектура комп’ютера | 2025 | 2026-10-11
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 107 | 2026-09-29 | Ігор Мельник | Викладач | ihor.melnyk@example.org | 3102 | Бази даних: практикум | 2024 | 2026-10-20
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 107 | 2026-09-29 | Ігор Мельник | Викладач | ihor.melnyk@example.org | 3103 | Історія Черкащини | 2021 | 2026-10-20
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 108 | 2026-10-09 | Олена Петренко | Студент | olena.petrenko@example.org | 3101 | Основи алгоритмізації | 2023 | 2026-10-23
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 108 | 2026-10-09 | Олена Петренко | Студент | olena.petrenko@example.org | 3104 | Архітектура комп’ютера | 2025 | 2026-10-23
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 109 | 2026-10-19 | Наталія Бондар | Містянин | nataliia.bondar@example.org | 3103 | Історія Черкащини | 2021 | 2026-11-02
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 109 | 2026-10-19 | Наталія Бондар | Містянин | nataliia.bondar@example.org | 3104 | Архітектура комп’ютера | 2025 | 2026-11-02
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 110 | 2026-10-29 | Ігор Мельник | Викладач | ihor.melnyk@example.org | 3101 | Основи алгоритмізації | 2023 | 2026-11-19
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 110 | 2026-10-29 | Ігор Мельник | Викладач | ihor.melnyk@example.org | 3103 | Історія Черкащини | 2021 | 2026-11-19
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 111 | 2026-11-08 | Олена Петренко | Студент | olena.petrenko@example.org | 3101 | Основи алгоритмізації | 2023 | 2026-11-22
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 111 | 2026-11-08 | Олена Петренко | Студент | olena.petrenko@example.org | 3102 | Бази даних: практикум | 2024 | 2026-11-22
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 111 | 2026-11-08 | Олена Петренко | Студент | olena.petrenko@example.org | 3104 | Архітектура комп’ютера | 2025 | 2026-11-30
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 112 | 2026-11-18 | Ігор Мельник | Викладач | ihor.melnyk@example.org | 3102 | Бази даних: практикум | 2024 | 2026-12-09
+дек. 02, 2026 2:46:07 AM com.library.MainApp lambda$main$0
+INFO: 112 | 2026-11-18 | Ігор Мельник | Викладач | ihor.melnyk@example.org | 3103 | Історія Черкащини | 2021 | 2026-12-09
+дек. 02, 2026 2:46:07 AM com.library.MainApp main
+INFO: Кількість рядків: 27; усі значення відповідають завданню.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.601 s
+[INFO] Finished at: 2026-12-02T02:46:07+02:00
+[INFO] ------------------------------------------------------------------------
