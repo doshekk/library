@@ -1,6 +1,3 @@
-target/
-.idea/
+/target/
+/.idea/
 *.iml
-.env
-*.log
-run.log
